@@ -20,4 +20,4 @@ venv/
 Thumbs.db
 
 # Dataset
-Customer_Churn.csv
+Customer-Churn.csv
