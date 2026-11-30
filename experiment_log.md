@@ -8,3 +8,5 @@ evaluated once, at the very end.
 | 1 |Dummy Classifier    | most_frequent, 5-fold stratified CV on train | 0.5000  | 0.7346   | 0.0000    | 0.0000 | 0.0   |
 | 2 |Logistic Regression | 3 features, 5-fold stratified CV on train    | 0.8107  | 0.7916   | 0.6535    | 0.4575 | 0.5381 |
 | 3 |Logistic Regression | all 19 features, preprocessing pipeline, 5-fold stratified CV on train | 0.8462 | 0.8021 | 0.6529 | 0.5431 | 0.5923 |
+
+..... missing
