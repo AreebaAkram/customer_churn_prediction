@@ -165,7 +165,7 @@ if submitted:
     )
 
     st.info(
-        "Only 7 customer fields are entered. The remaining fields use "
+        "Only 7 customer fields are available for testing purposes. The remaining fields use "
         "typical values from the training dataset (categorical modes "
         "and the median TotalCharges). TotalCharges is set to zero "
         "when tenure is zero."

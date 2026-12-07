@@ -1,7 +1,6 @@
 # Experiment Log
 
-Rule: log cross-validation / validation results only. The test set is
-evaluated once, at the very end.
+log cross-validation / validation results only. The test set is evaluated once, at the very end.
 
 | # | Model | Setup (features, CV, class_weight, params)                | ROC-AUC | Accuracy | Precision | Recall |  F1   | PR-AUC |
 |---|-------|-----------------------------------------------------------|---------|----------|-----------|--------|-------|--------|
@@ -13,3 +12,7 @@ evaluated once, at the very end.
 | 6 |Random Forest (Balanced) |0.8233 |	0.7748 | 0.5659 | 0.6468 | 0.6035 | 0.6080 |
 | 7 |SVC | 0.7998 | 0.8035 | 0.6772 | 0.4977 | 0.5735 | 0.6374 |
 | 8 |SVC (Balanced) | 0.8270 | 0.7506 | 0.5200 | 0.7813 | 0.6242 | 0.6066 |
+| 9 | Logistic Regression (Tuned) | 0.8462 | 0.8021 | 0.6529 | 0.5431 | 0.5923 | 0.6617	|
+| 10 | Random Forest (Tuned) | 0.8474 | 0.8048 | 0.6811 | 0.4997 | 0.5760 | 0.6630 |
+
+
